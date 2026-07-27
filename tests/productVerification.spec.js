@@ -9,7 +9,7 @@ test("Search Product", async({pomManager,page}) =>{
     await expect(title).toContain(title);
 })
 
-test.only("Verify if Search results are available",async({pomManager,page}) =>{
+test("Verify if Search results are available",async({pomManager,page}) =>{
     await page.goto("https://www.amazon.in/ref=nav_signin");
     let category = testdata.category;
     await pomManager.productValid.searchProduct(category,page);
