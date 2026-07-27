@@ -23,7 +23,7 @@ export default defineConfig({
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
-  reporter: 'html',
+  reporter: [['html'],["allure-playwright",{outputfolder:"my-allure-results"}]],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
     /* Base URL to use in actions like `await page.goto('')`. */
@@ -39,7 +39,7 @@ export default defineConfig({
     {name:"setup",testMatch:"**/*.setup.js"},
     {
       name: 'chromium',
-      use: { ...devices['Desktop Chrome'], storageState:'playwright/.auth/user.json'},
+      use: { ...devices['Desktop Chrome'], storageState:'C:/Users/Priya Raman/OneDrive/Desktop/Amazon Mock Project/Amazon_Automation/.auth/user.json'},
       dependencies:['setup']
     },
 
