@@ -8,7 +8,7 @@ test("search kitchenware", async ({ browser }) => {
   console.log(brand);
   await expect.soft(brand).toContain("10X");
 });
-test.only("Read Review", async({page}) => {
+test("Read Review", async({page}) => {
     let rReview = new HomeImprovement(page);
     let review = await rReview.readReview(page);
     await expect(review).toContain("Great");
