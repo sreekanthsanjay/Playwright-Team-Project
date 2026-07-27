@@ -4,7 +4,7 @@ import Login from '../login_POM/login.page';
 import testdata from '../testData.json';
 import path from 'path';
 
-const authFile = path.join(__dirname, '../playwright/.auth/user.json');
+const authFile = path.join(__dirname, '../.auth/user.json');
 
 setup('authentication', async ({ page }) => {
   const url = testdata.url;
