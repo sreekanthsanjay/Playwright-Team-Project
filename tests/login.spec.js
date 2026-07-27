@@ -1,6 +1,7 @@
 import {test,expect} from "@playwright/test"
 import testdata from "../testData.json"
 import Login from "../login_POM/login.page"
+
 test("Valid Login", {tag:"@smoke"}, async({page}) =>{
   let url = testdata.url;
   let username = testdata.username;
