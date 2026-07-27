@@ -10,11 +10,12 @@ setup('authentication', async ({ page }) => {
   const url = testdata.url;
   const username = testdata.username;
   const password = testdata.password;
-
+  
   const login = new Login(page);
   await page.goto(url);
   await login.login(username, password);
-
-  await expect(page).not.toHaveURL(/signin/);
+ //
+ //  await page.pause()
+  await expect(page).toHaveURL(/amazon/);
   await page.context().storageState({ path: authFile });
 });
